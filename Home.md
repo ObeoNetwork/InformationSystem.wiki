@@ -24,7 +24,7 @@ You can define:
 * Etc.
 
 !doc/images/database1.png!
-"Database Designer Getting Started":Obeo%20Network%20-%20Base%20de%20donnees%20et%20Scaffolding.textile
+"Database Designer Getting Started":Obeo%20Network%20-%20Base%20de%20donnees%20et%20Scaffolding
 
 h2. Entity Designer
 
@@ -36,7 +36,7 @@ This module uses a dedicated Entity metamodel and implements the following diagr
 
 !doc/images/entity1.png!
 
-"Entity Designer Reference Documentation (french)":Obeo%20Network%20-%20Entity%20Designer.textile
+"Entity Designer Reference Documentation (french)":Obeo%20Network%20-%20Entity%20Designer
 
 h2. Graal Designer
 
@@ -53,7 +53,7 @@ This module uses a dedicated Graal metamodel and implements the following diagra
 
 !doc/images/graal1.png!
 
-"Graal Designer Reference Documentation (french)":Obeo%20Network%20-%20Graal%20tooling.textile
+"Graal Designer Reference Documentation (french)":Obeo%20Network%20-%20Graal%20tooling
 
 h2. Cinematic Designer
 
@@ -66,7 +66,7 @@ This module uses a dedicated Cinematic metamodel and implements the following di
 
 !doc/images/cinematic1.jpg!
 
-"Cinematic Designer Reference Documentation (french)":Obeo%20Network%20-%20Cinematic%20tooling.textile
+"Cinematic Designer Reference Documentation (french)":Obeo%20Network%20-%20Cinematic%20tooling
 
 h2. SOA Designer
 
@@ -79,7 +79,7 @@ This module uses a dedicated SOA metamodel and implements the following diagrams
 
 !doc/images/soa1.png!
 
-"SOA Designer Reference Documentation (french)":Obeo%20Network%20-%20SOA%20Designer.textile
+"SOA Designer Reference Documentation (french)":Obeo%20Network%20-%20SOA%20Designer
 
 h2. Requirement Designer
 
@@ -87,4 +87,4 @@ Requirement Designer allows you to manage your requirements thanks to a graphica
 
 !doc/images/requirement1.png!
 
-"Requirement Designer Reference Documentation (french)":Obeo%20Network%20-%20Requirements%20tooling.textile
+"Requirement Designer Reference Documentation (french)":Obeo%20Network%20-%20Requirements%20tooling
