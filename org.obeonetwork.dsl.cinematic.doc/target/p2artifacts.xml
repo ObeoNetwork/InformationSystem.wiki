@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?artifactRepository version='1.1.0'?>
+<artifacts size='1'>
+  <artifact classifier='osgi.bundle' id='org.obeonetwork.dsl.cinematic.doc' version='2.2.0.202109011334'>
+    <properties size='5'>
+      <property name='artifact.size' value='773695'/>
+      <property name='download.size' value='773695'/>
+      <property name='maven-groupId' value='org.obeonetwork'/>
+      <property name='maven-artifactId' value='org.obeonetwork.dsl.cinematic.doc'/>
+      <property name='maven-version' value='2.2.0-SNAPSHOT'/>
+    </properties>
+  </artifact>
+</artifacts>
