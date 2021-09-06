@@ -1,0 +1,12 @@
+Manifest-Version: 1.0
+Bundle-SymbolicName: fr.gouv.mindef.safran.database.doc;singleton:=tru
+ e
+Bundle-Name: Obeo Network Database Documentation
+Bundle-Version: 2.2.0.202109011334
+Require-Bundle: org.eclipse.core.runtime
+Bundle-ManifestVersion: 2
+Bundle-Activator: fr.gouv.mindef.safran.database.doc.Activator
+Bundle-ActivationPolicy: lazy
+Bundle-RequiredExecutionEnvironment: JavaSE-1.6
+Bundle-Vendor: Obeo Network
+
