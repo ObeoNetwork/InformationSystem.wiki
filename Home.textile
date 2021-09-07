@@ -28,6 +28,7 @@ Ces éditeurs peuvent être utilisés pour définir:
 * Contraintes
 
 !doc/images/database1.png!
+
 "Database Designer Getting Started":Obeo%20Network%20-%20Base%20de%20donnees%20et%20Scaffolding
 
 h2. Entity Designer
