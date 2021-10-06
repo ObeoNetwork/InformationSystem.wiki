@@ -27,7 +27,7 @@ Ces éditeurs peuvent être utilisés pour définir:
 * Index, séquences
 * Contraintes
 
-!doc/images/database1.png!
+!{width:100%}pics/BDD_Modelisation_01.png!
 
 "Database Designer Getting Started":Obeo%20Network%20-%20Base%20de%20donnees%20et%20Scaffolding
 
@@ -39,7 +39,7 @@ Il utilise un méda-modèle d'entité dédié, et propose les diagrammes suivant
 * Block Hierarchy
 * Entity Diagram
 
-!doc/images/entity1.png!
+!{width:100%}pics/entities/Entities_diagram.png!
 
 "Entity Designer Getting Started":Obeo%20Network%20-%20Entity%20Designer
 
@@ -56,7 +56,7 @@ Le module Graal se repose sur un méta-model dédié, et défini les diagrammes 
 * Acteurs
 * Scénarios utilisateur
 
-!doc/images/graal1.png!
+!{width:100%}pics/diagrams/tasksgraph/Tasks_Graph.png!
 
 "Graal Designer Getting Started":Obeo%20Network%20-%20Graal%20tooling
 
@@ -72,7 +72,7 @@ Ce module embarque un méta-modèle dédié, et défini les diagrammes suivants:
 * UI Structure
 * Toolkit
 
-!doc/images/cinematic1.jpg!
+!{width:100%}pics/FlowDiagram/FlowDiagram-02.png!
 
 "Cinematic Designer Getting Started":Obeo%20Network%20-%20Cinematic%20tooling
 
@@ -86,7 +86,7 @@ Ce module embarque un méta-model SOA dédié, et défini les diagrammes suivant
 * DTO 
 * Liens entre DTO et Entity 
 
-!doc/images/soa1.png!
+!pics/soa/SOA_Diagram.png!
 
 "SOA Designer Getting Started":Obeo%20Network%20-%20SOA%20Designer
 
