@@ -72,7 +72,7 @@ Ce module embarque un méta-modèle dédié, et défini les diagrammes suivants:
 * UI Structure
 * Toolkit
 
-!{width:100%}pics/FlowDiagram/FlowDiagram-02.png!
+!{width:100%}doc/images/cinematic1.png!
 
 "Cinematic Designer Getting Started":Obeo%20Network%20-%20Cinematic%20tooling
 
