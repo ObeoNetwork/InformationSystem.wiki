@@ -42,8 +42,8 @@ Les éléments suivants sont affichés sur le diagramme :
 
 Les outils fournis par la palette sont :
 
-| !pics/diagram/New binding.png! | Création d'un _Binding_ entre deux éléments. Un assistant permet de sélectionner un premier type structuré parmi ceux contenus par le package, puis de sélectionner un deuxième type structuré dans toute la session de travail. |
-| !pics/diagram/Bind existing element.png! | Création d'un _Binding_ entre un type structuré déjà affiché sur le diagramme et un deuxième type structuré. Un assistant permet de sélectionner ce deuxième type structuré dans toute la session de travail. |
+| !pics/diagram/NewBinding.png! | Création d'un _Binding_ entre deux éléments. Un assistant permet de sélectionner un premier type structuré parmi ceux contenus par le package, puis de sélectionner un deuxième type structuré dans toute la session de travail. |
+| !pics/diagram/BindExistingElement.png! | Création d'un _Binding_ entre un type structuré déjà affiché sur le diagramme et un deuxième type structuré. Un assistant permet de sélectionner ce deuxième type structuré dans toute la session de travail. |
 
 h4. Navigation vers l'éditeur de binding
 
