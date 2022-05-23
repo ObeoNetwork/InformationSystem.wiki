@@ -3,7 +3,7 @@ __Copyright (c) 2008, 2022 Obeo -  All rights reserved. This program and the acc
 @Authors@ Stéphane Thibaudeau
 @Contact@ stephane.thibaudeau@obeo.fr
 
-h1. Obeo Network - Outillage Graal
+h1. ISD - Outillage Graal
 
 *Graal* est une méthode d'analyse dont le but est la modélisation du besoin utilisateur et la description des Interfaces Homme-Machine d'un système d'information tant d'un point de vue statique que d'un point de vue dynamique.
 L'objectif de la méthode Graal est de capturer et formaliser le besoin utilisateur au travers d'une analyse de la tâche.
