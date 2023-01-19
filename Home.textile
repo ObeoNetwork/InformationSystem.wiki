@@ -9,7 +9,7 @@ Ces éditeurs graphiques peuvent être aisément adapté, customisés, ou combin
 IS-Designer est prêt-à-l'emploi sous la forme d'un package Eclipse disponible "ici":https://github.com/ObeoNetwork/InformationSystem/releases
 Les plugins de IS-Designers sont basés sur la license Open-source EPL: (http://www.eclipse.org/legal/epl-v10.html)
 
-IS-Designer se base sur "Obeo Designer":https://www.obeodesigner.com/en/ v11.3
+IS-Designer se base sur "Obeo Designer":https://www.obeodesigner.com/en/
 
 h2. Database Designer
 
@@ -29,7 +29,7 @@ Ces éditeurs peuvent être utilisés pour définir:
 
 !{width:100%}homepics/database1.png!
 
-"Database Designer Getting Started":Obeo%20Network%20-%20Base%20de%20donnees%20et%20Scaffolding
+"Database Designer Getting Started":ISD%20-%20Base%20de%20donnees%20et%20Scaffolding
 
 h2. Entity Designer
 
@@ -41,7 +41,7 @@ Il utilise un méda-modèle d'entité dédié, et propose les diagrammes suivant
 
 !{width:100%}homepics/entity1.png!
 
-"Entity Designer Getting Started":Obeo%20Network%20-%20Entity%20Designer
+"Entity Designer Getting Started":ISD%20-%20Entity%20Designer
 
 h2. Graal Designer
 
@@ -58,7 +58,7 @@ Le module Graal se repose sur un méta-model dédié, et défini les diagrammes 
 
 !{width:100%}homepics/graal1.png!
 
-"Graal Designer Getting Started":Obeo%20Network%20-%20Graal%20tooling
+"Graal Designer Getting Started":ISD%20-%20Graal%20tooling
 
 h2. Cinematic Designer
 
@@ -74,7 +74,7 @@ Ce module embarque un méta-modèle dédié, et défini les diagrammes suivants:
 
 !{width:100%}homepics/cinematic1.png!
 
-"Cinematic Designer Getting Started":Obeo%20Network%20-%20Cinematic%20tooling
+"Cinematic Designer Getting Started":ISD%20-%20Cinematic%20tooling
 
 h2. SOA Designer
 
@@ -88,7 +88,7 @@ Ce module embarque un méta-model SOA dédié, et défini les diagrammes suivant
 
 !{width:100%}homepics/soa1.png!
 
-"SOA Designer Getting Started":Obeo%20Network%20-%20SOA%20Designer
+"SOA Designer Getting Started":ISD%20-%20SOA%20Designer
 
 h2. Requirement Designer
 
@@ -97,4 +97,4 @@ Ces exigences peuvent être attachées à n'importe quels éléments au sein de 
 
 !{width:100%}homepics/requirement1.png!
 
-"Requirement Designer Getting Started":Obeo%20Network%20-%20Requirements%20tooling
+"Requirement Designer Getting Started":ISD%20-%20Requirements%20tooling
