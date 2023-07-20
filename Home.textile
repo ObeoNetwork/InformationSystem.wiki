@@ -7,7 +7,7 @@ Chacun de ces modeleurs propose un éditeur de diagramme prêt à l'emploi, perm
 Ces éditeurs graphiques peuvent être aisément adapté, customisés, ou combinés avec d'autres langages (DSLs).
 
 IS-Designer est prêt-à-l'emploi sous la forme d'un package Eclipse disponible "ici":https://github.com/ObeoNetwork/InformationSystem/releases
-Les plugins de IS-Designers sont basés sur la license Open-source EPL: (http://www.eclipse.org/legal/epl-v10.html)
+Les plugins de IS-Designers sont basés sur la license Open-source EPL: (https://www.eclipse.org/legal/epl-2.0/)
 
 IS-Designer se base sur "Obeo Designer":https://www.obeodesigner.com/en/
 
