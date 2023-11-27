@@ -1,4 +1,4 @@
-__Copyright (c) 2008, 2023 Obeo -  All rights reserved. This program and the accompanying materials are made available under the terms of the Eclipse Public License v1.0__
+__Copyright (c) 2008, 2023 Obeo -  All rights reserved. This program and the accompanying materials are made available under the terms of the Eclipse Public License v2.0__
 
 h1. ISD - Outillage Graal
 
@@ -17,7 +17,9 @@ bq. File > New > Other ... > Graal Model (Catégorie IS Designer)
 
 !pics/SafranGraalWizard01.png!
 
-Cet assistant vous permet de définir le nom du modèle que vous souhaitez créer ainsi que de définir son répertoire destination.
+Cet assistant permet de définir 
+* le nom du modèle à créer (l'extension du modèle est automatiquement ajoutée à la fin du nom en grisée et en italique s'il n'y a pas d'extension précisée),
+* le projet ou répertoire de destination pour cette nouvelle ressource :
 
 !pics/SafranGraalWizard02.png!
 
@@ -59,6 +61,14 @@ Pour créer un diagramme d'un certain type, il suffit de sélectionner l'éléme
 bq. New... > #Nom du diagramme#
 
 puis renseigner le nom du diagramme et, enfin, valider.
+
+Les diagrammes suivants peuvent être ouverts en mode "Vue Partielle". Le fonctionnement des Vues Partielles est décrit dans la section "ISD – Outillage environnement / Vues Partielles":../../org.obeonetwork.dsl.environment.design.doc/doc/ISD%20-%20Environment%20tooling.html#vues_partielles
+* Tasks Graph
+* Actions Plan
+* Actors Graph
+* TasksGroup Graph
+* Use Cases Main View
+* Use Case Diagram
 
 Par exemple sur un _System_, trois types de diagrammes peuvent être créés comme présenté sur la capture d'écran suivante :
  
@@ -329,6 +339,22 @@ Les outils fournis par la palette sont :
 | !pics/diagrams/domainclasses/Create%20bidi%20composition.png! | Création d'une relation de contenance bidirectionnelle. |
 | !pics/diagrams/domainclasses/Create%20external.png! | Ajout d'une classe participante externe. Cet outil permet de faire apparaitre une classe participante définie dans un autre package pour créer des relations avec les classes du package courant. Cet outil est activable via le calque _External Domain Classes_ |
 
+h4(#value_constraints). Contraintes sur les valeurs des attributs d'une entité
+
+Les attributs de _DomainClass_ sont pourvus de champs _minimum_, _maximum_ et optionellement _pattern_.
+La nature de ces champs dépend de la nature du type, qui peut être *textuel* (essentiellement _String_), *numérique* (_Integer_, _Long_, _Float_, etc.) ou *autre* (_Boolean_, _Binary_, etc.).
+
+Pour un type de nature *textuel* :
+* _minimum_ : longueur minimale du texte
+* _maximum_ : longueur maximale du texte
+* _pattern_ : expression régulière (format ECMA 262) à laquelle le texte doit se conformer
+
+Pour un type de nature *numérique* :
+* _minimum_ : valeur minimale requise
+* _maximum_ : valeur maximale autorisée
+* _pattern_ : non-applicable
+
+Pour un type de nature *autre* ces champs sont non-applicables.
 
 h3. Gestion des User Stories
 

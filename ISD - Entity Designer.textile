@@ -1,4 +1,4 @@
-__Copyright (c) 2008, 2023 Obeo -  All rights reserved. This program and the accompanying materials are made available under the terms of the Eclipse Public License v1.0__
+__Copyright (c) 2008, 2023 Obeo -  All rights reserved. This program and the accompanying materials are made available under the terms of the Eclipse Public License v2.0__
 
 h1. ISD - Entity Designer
 
@@ -16,7 +16,9 @@ bq. File > New > Other ... > Entity Model (Catégorie IS Designer)
 
 !pics/SafranEntityWizard01.png!
 
-Cet assistant vous permet de définir le nom du modèle que vous souhaitez créer ainsi que de définir son répertoire destination. 
+Cet assistant permet de définir 
+* le nom du modèle à créer (l'extension du modèle est automatiquement ajoutée à la fin du nom en grisée et en italique s'il n'y a pas d'extension précisée),
+* le projet ou répertoire de destination pour cette nouvelle ressource :
 
 !pics/SafranEntityWizard02.png!
 
@@ -65,6 +67,10 @@ Par exemple sur un objet racine _Entities_, deux types de représentation peuven
 
 Pour ouvrir un diagramme il suffit de double-cliquer sur le diagramme dans la vue _Model Explorer_. Attention seuls les diagrammes correspondants aux points de vue sélectionnés sur la session sont affichés dans la vue _Model Explorer_. 
 
+Les diagrammes suivants peuvent être ouverts en mode "Vue Partielle". Le fonctionnement des Vues Partielles est décrit dans la section "ISD – Outillage environnement / Vues Partielles":../../org.obeonetwork.dsl.environment.design.doc/doc/ISD%20-%20Environment%20tooling.html#vues_partielles
+* Entities Namespaces Hierarchy
+* Entities Diagram
+
 h3. Entities Namespaces Hierarchy (pour l'objet racine _Entities_)
 
 Les entités (_Entity_) sont organisées en packages (_Namespaces_).
@@ -87,6 +93,7 @@ Les éléments suivants sont affichés sur le diagramme :
 Les outils fournis par la palette sont :
 
 | !pics/hierarchy/Create%20namespace.png! | Création d'un package. Un package peut être créé sur le fond du diagramme ou à l'intérieur d'un autre package. |
+| !pics/hierarchy/Create%20namespace%20from%20other.png! | Création d'un package par duplication d'un package de DTO. Voir le diagramme "Diagramme des entités" ci-dessous. |
 
 h4. Navigation vers d'autres diagrammes
 
@@ -112,6 +119,7 @@ Les éléments suivants sont affichés sur le diagramme :
 Les outils fournis par la palette sont :
 
 | !pics/entities/Create%20namespace.png! | Création d'un sous-package. |
+| !pics/entities/Create%20namespace%20from%20DTO.png! | Création d'un package à partir d'un package de DTO. |
 | !pics/entities/Create%20entity.png! | Création d'une entité. |
 | !pics/entities/Create%20entity%20from%20dto.png! | Création d'entités à partir de DTO. |
 | !pics/entities/Create%20attribute.png! | Création d'un attribut d'entité. |
@@ -124,9 +132,53 @@ Les outils fournis par la palette sont :
 | !pics/entities/Create%20bidi%20composition.png! | Création d'une relation de contenance bidirectionnelle. |
 | !pics/entities/Create%20external.png! | Ajout d'une entité externe. Cet outil permet de faire apparaitre une entité définie dans un autre package pour créer des relations avec les entités du package courant. Cet outil est activable via le calque _External Entities_ |
 
-L'outil de création d'entités à partir de DTOs permet de sélectionner des DTOs (cf. documentation sur *SOA Designer*) et des références entre ces DTOs. Des entités et des relations sont créées pour chaque DTO et chaque référence sélectionné.
+L'outil de création d'entités à partir de DTOs permet de reproduire un modèle d'entités à partir d'un modèle de DTO. Une boîte de dialogue permet de choisir les DTO et les relations à prendre en compte. Les DTO choisis peuvent être de différents packages mais la structure de ces packages n'est pas reproduite. Les entités créées sont toutes dans le package courant du diagramme.
+Des entités et des relations sont créées pour chaque DTO et chaque référence sélectionnés. Les attributs ne sont pas dupliqués, il sont partagés avec les DTOs grâce à la référence Associated Types accessible dans la vue des propriétés de l'entité. La modélisation des DTOs est décrite dans la documentation de "ISD - SOA Designer":../../org.obeonetwork.dsl.soa.doc/doc/ISD%20-%20SOA%20Designer.html .
 
 !pics/entities/Dlg%20entity%20from%20dto.png!
+
+L'outil de création de package à partir d'un package de DTO permet de reproduire un modèle d'entités à partir d'un modèle de DTO en reproduisant la structure des packages. L'outil présente la hiérarchie des packages de DTO accessibles depuis le diagramme courant.
+
+La sélection d'un élément dans l'arbre entraîne la sélection de ses sous éléments, permettant de procéder à une sélection par soustraction plutôt que par addition.
+La désélection d'un élément dont tous les sous éléments sont sélectionnés entraîne la désélection de toute la hiérarchie. De manière synthétique :
+* Un clic sur un élément décoché coche l'élément et tous ses sous éléments.
+* Un clic sur un élément coché décoche l'élément et tous ses sous éléments.
+* Un clic sur un élément partiellement coché décoche l'élément et ne change pas l'état des sous éléments.
+
+Un élément est marqué partiellement sélectionné si certains de ses sous éléments sont sélectionnés mais pas tous.
+Lorsque tous les sous éléments d'un élément sont sélectionnés, celui-ci devient sélectionné.
+Les éléments marqués comme partiellement sélectionnés sont pris en compte par le traitement de duplication.
+
+La sélection d'une relation induit la sélection du DTO ciblé par celle-ci. Il est possible de désélectionner ce DTO, mais toute relation dont les deux types source et cible ne sont pas sélectionnés ne sera pas dupliquée.
+
+Le bouton finish est activé si au moins un package est sélectionné ou partiellement sélectionné.
+
+Le traitement crée les packages de plus haut niveau sélectionnés dans le package du diagramme courant.
+
+Les éléments pris en compte pour la duplication sont ceux dont :
+* la case à cocher est cochée ou partiellement cochée,
+* la lignée des parents est complètement sélectionnée jusqu'au package de plus haut niveau sélectionné.
+
+!pics/entities/Dlg%20entity%20namespace%20from%20dto.png!
+
+h4(#value_constraints). Contraintes sur les valeurs des attributs d'une entité
+
+Les attributs d'entité sont pourvus de champs _minimum_, _maximum_ et optionellement _pattern_.
+La nature de ces champs dépend de la nature du type, qui peut être *textuel* (essentiellement _String_), *numérique* (_Integer_, _Long_, _Float_, etc.) ou *autre* (_Boolean_, _Binary_, etc.).
+
+Pour un type de nature *textuel* :
+* _minimum_ : longueur minimale du texte
+* _maximum_ : longueur maximale du texte
+* _pattern_ : expression régulière (format ECMA 262) à laquelle le texte doit se conformer
+
+Pour un type de nature *numérique* :
+* _minimum_ : valeur minimale requise
+* _maximum_ : valeur maximale autorisée
+* _pattern_ : non-applicable
+
+Pour un type de nature *autre* ces champs sont non-applicables.
+
+Ces champs sont exploités par la génération et l'import OpenAPI (Swagger).
 
 h3. Table des entités
 
