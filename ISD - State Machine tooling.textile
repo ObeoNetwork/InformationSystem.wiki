@@ -1,4 +1,4 @@
-__Copyright (c) 2008, 2024 Obeo -  All rights reserved. This program and the accompanying materials are made available under the terms of the Eclipse Public License v2.0__
+__Copyright (c) 2008, 2025 Obeo -  All rights reserved. This program and the accompanying materials are made available under the terms of the Eclipse Public License v2.0__
 
 h1. ISD - Diagrammes de machine à états
 
@@ -36,6 +36,10 @@ Un object _State Machine_ et un diagramme de machine à états sont alors créé
 Il est possible de créer autant de diagrammes de machines à états que voulu pour un même objet.
 
 !pics/DiagramInExplorer.png!
+
+h2. Navigation dans les diagrammes
+
+Etant donné qu'il y a très peu de contraintes sur l'emplacement d'un diagramme à états, il peut être utile d'utiliser l'arborescence par point de vue pour les retrouver, tel que décrit dans le chapitre "ISD - Socle Obeo Designer":../../org.obeonetwork.dsl.environment.design.doc/doc/ISD%20-%20Environment%20tooling.html de la documentation.
 
 h2. Eléments affichés et palette d'outils
 

@@ -1,6 +1,34 @@
-__Copyright (c) 2008, 2024 Obeo -  All rights reserved. This program and the accompanying materials are made available under the terms of the Eclipse Public License v2.0__
+__Copyright (c) 2008, 2025 Obeo -  All rights reserved. This program and the accompanying materials are made available under the terms of the Eclipse Public License v2.0__
 
-h1. ISD - Outillage environnement
+h1(#obeo_designer). ISD - Socle Obeo Designer
+
+IS-Designer est un studio de conception de systèmes logiciels permettant de capturer le besoin et de décrire l'architecture de systèmes logiciels.
+
+IS-Designer est basé sur le studio de modélisation "Obeo Designer":https://www.obeodesigner.com/, qui apporte la notion de projet de modélisation.
+
+Un projet de modélisation IS-Designer est constitué de dossiers et de ressources. Les dossiers peuvent contenir des ressources, ou d'autres dossiers.
+
+Les ressources peuvent être classées en trois types :
+* Les documents (textes, images ou autres fichiers classiquement manipulés en documentation),
+* Les ressouces sémantiques qui contiennent les modèles sémantiques. Ce sont les données qui décrivent l'architecture d'une couche ou d'un sous ensemble du système modélisé.
+* La ressource graphique (extension de fichier aird), qui contient les diagrammes et autres représentations visuelles des modèles sémantiques. Ce modèle ne contient aucune données structurelle du système décrit, mais que les mises en forme (couleurs, formes, disposition, etc.) des éléments de modélisation dans différentes représentations visuelles.
+
+!./pics/ModelingProject_Structure.png!
+
+Le projet peut être parcouru suivant deux axes : structure des modèles sémantiques, ou bien types de représentation.
+
+1- Suivant le structure des modèles sémantiques :
+Les ressources sémantiques peuvent être dépliées de manière à laisser apparaître une structure arborescente sur les modèles. Lorsqu'une représentation existe pour un élément de modèle donné, celle-ci est présentée sous l'élément en question. Un double clic dans le Model Explorer permet d'ouvrir la représentation.
+Même si elle sont présentées sous des éléments du modèle sémantique, les représentations ne sont pas persistées dans le modèle sémantique mais dans la ressource aird.
+
+!./pics/ModelingProject_SemanticUnfold.png!
+
+2. Suivant les types de réprésentation :
+La ressource aird peut elle aussi être dépliée pour laisser apparaître la structure des points de vue appliqués au projet. Sous chaque point de vue sont énumérés les types de représentations, et sous chacun des types de représentations les représentations elles mêmes. Cette vue peut être utile losque l'on connaît le type de représentation que l'on souhaite consulter sans savoir sur quel élément sémantique il a été défini.
+
+!./pics/ModelingProject_AirdUnfold.png!
+
+h1(#outillage_environnement). ISD - Outillage environnement
 
 L'outillage environnement est le socle commun aux différents types de modeleurs que le studio IS-Designer fournit.
 
@@ -38,10 +66,18 @@ La mise en forme d'un diagramme ou d'une vue partielle peut être reproduite sur
 * Dans le menu contextuel sur le fond d'une représentation, séléctionner _Edit > Copy format_.
 * Dans le menu contextuel sur le fond d'une autre représentation, séléctionner _Edit > Paste layout_.
 
-h2. Le modèle environnement
+h2(#error_log). Vue error log
 
-Les modèles environnements sont principalement utilisés pour définir des librairies de types dans le but de rendre ces types disponibles dans les modèles Safr@n.
-Avant la version Safr@n 1.9 le modèle "obeo.environment" était ajouté par défaut dans les dépendances des projets modeling. Depuis la version Safr@n 1.9 il est possible de choisir les ressources environnements ajoutées lors de la création d'un projet modeling, ainsi que de gérer les ressources environnement d'un projet.
+Certaines fonctionnalités du studio peuvent sous certaines conditions signaler à l'utilisateur qu'il peut consulter la vue *Error Log* pour obtenir plus de détail. Cette vue peut être ouverte via le menu "Window > Show View > Error Log".
+
+Exemple de la vue Error Log suite à un traitement d'export Swagger avec messages d'avertissements :
+
+!./pics/ErrorLog.png!
+
+h2(#modele_environnement). Le modèle environnement
+
+Les modèles environnements sont principalement utilisés pour définir des librairies de types dans le but de rendre ces types disponibles dans les modèles ISD.
+Avant la version ISD 1.9 le modèle "obeo.environment" était ajouté par défaut dans les dépendances des projets modeling. Depuis la version ISD 1.9 il est possible de choisir les ressources environnements ajoutées lors de la création d'un projet modeling, ainsi que de gérer les ressources environnement d'un projet.
 
 h3(#modeling_project_creation). Création d'un projet modeling
 
@@ -81,7 +117,7 @@ Remarques :
 - Les changements sont appliqués mais pas sauvegardés
 - Il est possible d'annuler tous les changements opérés à l'aide du raccourci clavier "Ctrl+Z.
 
-h3. Création d'un modèle Environment
+h3(#error_log). Création d'un modèle Environment
 
 Un assistant de création de modèles Environment est accessible via le menu :
 
@@ -96,3 +132,35 @@ Cet assistant permet de définir
 !pics/Environment-ModelCreationWizard-02.png!
 
 Une fois l'assistant validé, le modèle est créé.
+
+h2(#metadata_definition). Le modèle de définitions de métadonnées
+
+Les modèles de définitions de métadonnées sont utlisés pour proposer à l'utilisateur final des métadonnées prédéfinies lors de la mise à jour des métadonnées d'un élément.
+Un exemple d'un tel modèle est accessible via l'URI: "platform:/plugin/org.obeonetwork.dsl.environment.common/model/obeo.metadatadef".
+
+Un modèle ".metadatadef" contient un élément racine de type *MetaDataDefinitions* contenant plusieurs éléments de type *MetaDataDefinition*.
+Une MetaDataDefinition possède trois attributs: *title*, *body* et *condition*. *title* et *body* sont le titre et le corps; *condition* est une expression AQL qui sera évaluée sur un élément acceptant les métadonnées. Si l'expression retourne vrai, alors la MetaDataDefinition est proposée pour créer une métadonnée sur l'élément, sinon elle n'est pas proposée.
+Si la métadonnée (Annotation) est créée sur l'élément, les attributs title et body de celle-ci auront comme valeurs celles de title et body de la MetaDataDefinition.
+Exemple: Une MetaDataDefinition avec title="Modeling studio", body="This element comes from an ISD modeling workbench" et condition="aql:true"
+pourra être applicable sur tous les éléments qui supportent des métadonnées.
+
+h3(#metadata_definition_contribution). Contribution d'un modèle de définitions de métadonnées
+
+Afin de contribuer un tel modèle, il faut utliser le point d'extension: "org.obeonetwork.dsl.environment.providedMetaDataDefinitionsModels".
+Ce point d'extenion permet de contribuer des modèles de définitions de métadonnées en définissant pour chacun d'eux :
+* Un nom
+* Une URI de la ressource contenant le modèle. Cette URI doit commencer par "platform:/plugin"
+
+Ces modèles sont chargés une seule fois, lorsque l'utilisateur final ouvre la fenêtre de sélection de métadonnées pour la première fois.
+
+h3(#metadata_definition_use). Utilisation de métadonnées contribuées via un modèle de définitions de métadonnées
+
+Pour utiliser des métadonnées provenant d'un modèle de définitions de métadonnées (contribué via le point d'extension), l'utilisateur final doit:
+Cliquer sur "..." dans l'onglet Metadatas de la vue Properties.
+Si une définition de métadonnée est applicable pour l'objet contexte, l'Annotation équivalente s'affiche parmi les Annotations candidates (colonne "Applicable Metadata") dans la fenêtre qui s'ouvre:
+
+!./pics/AddMetadataFromMetadataDefinitionDialog.png!
+
+Une définition de métadonnée est applicable sur un objet contexte si:
+1. sa condition s'évalue à vrai sur l'objet contexte
+2. l'objet contexte ne possède pas de métadonnée (Annotation) dont le titre est le même que celui de la définition de la métadonnée
